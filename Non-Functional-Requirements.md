@@ -1,0 +1,6 @@
+* No visible lag when using interface (high)
+* Low CPU usage (high)
+* No memory leaks (medium)
+* Tests / deployment should be performed automatically (low)
+* It should have Documentation on How it WorksTM (high)
+* One-line development environment setup (low)
