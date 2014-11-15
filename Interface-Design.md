@@ -12,4 +12,4 @@
 ![Zooming out from the page](https://i.imgur.com/GXFJSd6.png)
 ![After clicking on the + sign](https://i.imgur.com/bnqpAdR.png)
 
-This is still a work in progress and will require more experimentation in order to develop an easy-to-use and intuitive interface for joining/disconnecting pages.
+The main problem with this current design is that it's easy to go forward (create/join pages) but it's not clear how to go backwards (break a connection but keep the existing page). This is still a work in progress and will require more experimentation in order to develop an easy-to-use and intuitive interface for joining/disconnecting pages.
