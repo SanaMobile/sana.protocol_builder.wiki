@@ -5,10 +5,10 @@ This document scopes out the upcoming features coming to our product in the comi
 ## Jan 2015
 
 * Fully working user registration/login system
-* * Activa* tion link for new accounts
-* * Forgotten username email
-* * Password reset emails for existing accounts
-* * Account control panel for updating emails and passwords
+  * Activation link for new accounts
+  * Forgotten username email
+  * Password reset emails for existing accounts
+  * Account control panel for updating emails and passwords
 
 ## Feb 2015
 
