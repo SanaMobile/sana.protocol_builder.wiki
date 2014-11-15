@@ -13,4 +13,4 @@ This document scopes out the upcoming features coming to our product in the comi
 ## Feb 2015
 
 * Basic UI for editor
-** Non-functional CSS elements for each `element` type
+  * Non-functional CSS elements for each `element` type
