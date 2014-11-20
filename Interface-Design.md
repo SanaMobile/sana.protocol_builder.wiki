@@ -18,4 +18,6 @@ The main problem with this current design is that it's easy to go forward (creat
 
 ![Zooming out from the page](https://i.imgur.com/pfsmkch.png)
 
-In this design, the user is presented with a flat list of all the pages. By default, each page will connect to the next page and so on. However, for pages with multiple choice answers the user can specify which page to skip to via the drop down menu. The drop down only lists pages after the current page to prevent loops and avoid excessive front-end validation.
+In this design, the user is presented with a flat list of all the pages. By default, each page will connect to the next page. However, for pages with multiple choice answers the user can specify which page to skip to via the drop down menu. The drop down only lists pages after the current page to prevent loops and avoid excessive front-end validation.
+
+The "+" buttons allow the user to create new pages before, between, or after the existing pages. In addition, the user can drag the "headers" of each page to reorder them.
