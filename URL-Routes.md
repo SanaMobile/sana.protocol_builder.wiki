@@ -14,7 +14,7 @@ Lists all of the users' procedures (default view).
 
     /editor/#/procedures   
 
-This opens up the actual builder for a specific procedure (actual value should be a SHA string of procedure id for security).
+This opens up the actual builder for a specific procedure (actual value should be a salted SHA string of procedure id for security).
 
     /editor/#/procedures/{procedure_id}
     /editor/#/procedures/{procedure_id}/{page_id}
