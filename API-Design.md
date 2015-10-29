@@ -1,1 +1,0 @@
-All API endpoints should begin with `/api/v{current version}` to allow modularization and backwards compatibility.
