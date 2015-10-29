@@ -1,0 +1,1 @@
+The frontend is a Single Page Application (SPA) written in Ember.js. The backend is a Django + PostgreSQL application that provides an RESTful API for the frontend. The decoupled nature of the frontend and backend opens the possiblity of implementing the editor in other mediums such as mobile applications.
