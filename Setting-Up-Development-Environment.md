@@ -70,7 +70,7 @@ sudo -u postgres createdb sample_db_name
 ```
 
 Then export the required environment variables below. You may want to add these commands to your `~/.bashrc` to save time in the future.
-```
+```bash
 export DJANGO_SECRET_KEY='sample_secret_key'
 export DJANGO_DB_NAME='sample_db_name'
 export DJANGO_DB_USER='sample_db_user'
