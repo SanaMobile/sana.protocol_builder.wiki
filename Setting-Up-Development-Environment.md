@@ -2,7 +2,7 @@
 
 ## Linux
 
-Note that these commands were written with Ubuntu/Linux Mint in mind since it uses `apt`. If you use another distribution, you may need to find the equivalent packages for your system.
+Note that these commands were written with Ubuntu/Linux Mint in mind since they use `apt`. If you use another distribution, you may need to find the equivalent packages and commands for your system.
 
 ```bash
 # Install Python
