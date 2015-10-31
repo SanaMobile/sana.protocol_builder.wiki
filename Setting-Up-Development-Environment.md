@@ -1,18 +1,75 @@
-Setting up database (dev)
-===
+# 1. Install Tools
 
-##Linux
+## Linux
 
-After running the `dev_setup_linux.bash` script, enter these into the terminal:
+Note that these commands were written with Ubuntu/Linux Mint in mind since it uses `apt`. If you use another distribution, you may need to find the equivalent packages for your system.
 
+```bash
+# Install Python
+sudo apt-get install -y python
+sudo apt-get install -y python-pip
+sudo apt-get install -y python-dev
+
+# Install Postgres
+sudo apt-get install -y postgresql
+sudo apt-get install -y python-psycopg2
+sudo apt-get install -y libpq-dev
+
+# Install Node
+sudo apt-get install -y nodejs npm
+sudo ln -s `which nodejs` /usr/bin/node
 ```
+
+## OSX
+
+```bash
+# Install brew
+ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+export PATH="/usr/local/bin:$PATH"
+source ~/.bash_profile
+
+# Ensure brew is up to date
+brew update
+
+# Install Python
+brew install python
+
+# Install Postgres
+brew install postgresql
+
+# Install npm
+brew install npm
+```
+
+# 2. Install Project Dependencies
+
+```bash
+cd src-backend/
+pip install -r requirements.txt
+```
+
+```bash
+cd src-frontend/
+npm install -g bower
+npm install -g gulp
+npm install -g coffee-script
+npm install -g mocha
+npm install
+bower install
+```
+
+# 3. Setting up database
+
+## Linux
+
+Enter the following commands into the terminal:
+```bash
 sudo -u postgres createuser --superuser sample_db_user
 sudo -u postgres psql -c "ALTER USER sample_db_user WITH PASSWORD 'sample_db_password';"
 sudo -u postgres createdb sample_db_name
 ```
 
-Finally, export the required environment variables:
-
+Then export the required environment variables below. You may want to add these commands to your `~/.bashrc` to save time in the future.
 ```
 export DJANGO_SECRET_KEY='sample_secret_key'
 export DJANGO_DB_NAME='sample_db_name'
@@ -20,51 +77,59 @@ export DJANGO_DB_USER='sample_db_user'
 export DJANGO_DB_PASSWORD='sample_db_password'
 ```
 
-##OS X
+## OSX
 
-
-After running the `dev_setup_osx.bash` script, start the postgres server in a terminal by entering:
-
-```
+Start the `postgres` server in a terminal by entering:
+```bash
 postgres -D /usr/local/var/postgres
 ```
-Then enter these into a separate terminal:
 
-```
+Then enter these into a separate terminal:
+```bash
 sudo su _postgres
 createuser --superuser sample_db_user
 ```
 
 Inside the Postgres terminal enter:
-
-```
+```bash
 \password sample_db_password
 ```
 
 Once prompted for the password enter `sample_db_password` again and then exit with `Ctrl+D`. Finally enter:
-
-```
+```bash
 createdb sample_db_name
 ```
 
 Finally, export the required environment variables:
-
-```
+```bash
 export DJANGO_SECRET_KEY='sample_secret_key'
 export DJANGO_DB_NAME='sample_db_name'
 export DJANGO_DB_USER='sample_db_user'
 export DJANGO_DB_PASSWORD='sample_db_password'
 ```
 
-Extra Configurations
-===
+# 4. Running backend and frontend
 
-
-###Git Hooks (OS X and Linux)
-
-Set up Git hooks:
-
+In one terminal window:
+```bash
+cd src-backend
+./manage syncdb
+./manage runserver
 ```
+
+In another terminal window:
+```bash
+cd src-frontend
+gulp debug
+```
+
+# 5. Extra Configurations
+
+These are optional but highly recommended.
+
+## Git Hooks
+
+```bash
 cd scripts/
 chmod +x setup_hooks.sh
 ./setup_hooks.sh
