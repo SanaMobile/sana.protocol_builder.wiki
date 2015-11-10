@@ -18,6 +18,9 @@ sudo apt-get install -y libpq-dev
 # Install Node
 sudo apt-get install -y nodejs npm
 sudo ln -s `which nodejs` /usr/bin/node
+
+# Install libffi
+sudo apt-get install -y libffi-dev
 ```
 
 ## OSX
@@ -134,4 +137,3 @@ cd scripts/
 chmod +x setup_hooks.sh
 ./setup_hooks.sh
 ```
-
