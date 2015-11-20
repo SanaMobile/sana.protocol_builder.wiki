@@ -9,6 +9,7 @@ Note that these commands were written with Ubuntu/Linux Mint in mind since they 
 sudo apt-get install -y python
 sudo apt-get install -y python-pip
 sudo apt-get install -y python-dev
+sudo apt-get install -y libffi-dev # For compiling bcrypt
 
 # Install Postgres
 sudo apt-get install -y postgresql
@@ -18,9 +19,6 @@ sudo apt-get install -y libpq-dev
 # Install Node
 sudo apt-get install -y nodejs npm
 sudo ln -s `which nodejs` /usr/bin/node
-
-# Install libffi
-sudo apt-get install -y libffi-dev
 ```
 
 ## OSX
@@ -47,15 +45,15 @@ brew install npm
 # 2. Install Project Dependencies
 
 ```bash
-cd src-backend/
+cd src-django/
 pip install -r requirements.txt
 ```
 
 ```bash
-cd src-frontend/
+cd src-backbone/
 npm install -g bower
 npm install -g gulp
-npm install -g coffee-script
+npm install -g browserify
 npm install -g mocha
 npm install
 bower install
@@ -115,14 +113,14 @@ export DJANGO_DB_PASSWORD='sample_db_password'
 
 In one terminal window:
 ```bash
-cd src-backend
+cd src-django
 ./manage syncdb
 ./manage runserver
 ```
 
 In another terminal window:
 ```bash
-cd src-frontend
+cd src-backbone
 gulp debug
 ```
 
