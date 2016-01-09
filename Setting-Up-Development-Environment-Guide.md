@@ -51,13 +51,8 @@ pip install -r requirements.txt
 
 ```bash
 cd src-backbone/
-npm install -g bower
-npm install -g gulp
-npm install -g jshint
-npm install -g browserify
-npm install -g mocha
+npm install -g bower gulp jshint browserify mocha
 npm install
-bower install
 ```
 
 # 3. Setting up database
