@@ -72,6 +72,10 @@ export DJANGO_SECRET_KEY='sample_secret_key'
 export DJANGO_DB_NAME='sample_db_name'
 export DJANGO_DB_USER='sample_db_user'
 export DJANGO_DB_PASSWORD='sample_db_password'
+export EMAIL_FROM='Sample Name <name@email.com>'
+export EMAIL_HOST='smtp.example.com'
+export EMAIL_HOST_USER='name@email.com'
+export EMAIL_HOST_PASSWORD='sample_password'
 ```
 
 ## OSX
@@ -103,6 +107,10 @@ export DJANGO_SECRET_KEY='sample_secret_key'
 export DJANGO_DB_NAME='sample_db_name'
 export DJANGO_DB_USER='sample_db_user'
 export DJANGO_DB_PASSWORD='sample_db_password'
+export EMAIL_FROM='Sample Name <name@email.com>'
+export EMAIL_HOST='smtp.example.com'
+export EMAIL_HOST_USER='name@email.com'
+export EMAIL_HOST_PASSWORD='sample_password'
 ```
 
 # 4. Running backend and frontend
