@@ -14,13 +14,13 @@ Only the user that owns the procedure may access or modify it.
 
 | Field Name | Type | Required? | Default Value | Read Only? | Description |
 |------------|------|-----------|---------------|------------|-------------|
-| Title | `String` | Yes | | No | The name for this procedure |
-| Author | `String` | No | `owner.first_name + ' ' + owner.last_name` | No | The creator of this procedure |
-| Owner | `User` | Yes | | No | The user that owns this procedure. This is inferred from the authorization token.  |
-| UUID | `UUID` | Yes |  | Yes | A unique identifier for this procedure. This value is auto-generated |
-| Created | `Datetime` | Yes |  | Yes | The time that this object was created. This value is auto-generated |
-| Last Modified | `Datetime` | Yes |  | Yes | The last time that this object was updated. This value is auto-generated. |
-| Pages | `List<Page>` | No | `[]` | No | The pages that are contained within this procedure. This is auto-updated when a page is created that belongs to this procedure. |
+| `title` | `string` | Yes | | No | The name for this procedure |
+| `author` | `string` | No | `owner.first_name + ' ' + owner.last_name` | No | The creator of this procedure |
+| `owner` | `User` | Yes | | No | The user that owns this procedure. This is inferred from the authorization token.  |
+| `uuid` | `uuid` | Yes |  | Yes | A unique identifier for this procedure. This value is auto-generated |
+| `created` | `datetime` | Yes |  | Yes | The time that this object was created. This value is auto-generated |
+| `last_modified` | `datetime` | Yes |  | Yes | The last time that this object was updated. This value is auto-generated. |
+| `pages` | `list<Page>` | No | `[]` | No | The pages that are contained within this procedure. This is auto-updated when a page is created that belongs to this procedure. |
 
 ## Creating
 
