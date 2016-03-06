@@ -17,7 +17,7 @@ Only the user that owns the procedure that this page is a part of may access or 
 | procedure | `Procedure` | Yes | | No | The procedure that this page belongs to. |
 | display_index | `int` | Yes |  | No | Represents where the page is located from 1..n within the procedure. |
 | show_if | `list<ShowIf>` | No | | No | The condition for displaying this page. You can have a maximum of one of these per page.  |
-| elements | `list<Element>` | No |  | Yes | The elements that make up this page. These are automatically added when creating an element. |
+| elements | `list<Element>` | No |  | No | The elements that make up this page. These are automatically added when creating an element. |
 | `created` | `datetime` | Yes |  | Yes | The time that this object was created. This value is auto-generated |
 | `last_modified` | `datetime` | Yes |  | Yes | The last time that this object was updated. This value is auto-generated. |
 
