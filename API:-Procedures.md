@@ -65,7 +65,7 @@ Authorization: Token <token>
 
 ## Updating
 
-To update a procedure `UPDATE` to `/api/procedures/{id}`, where `id` is the `id` of the procedure. You only need to send the fields that are to be updated in the body of the request. Sending up other fields that are not modified, will not do anything.
+To update a procedure `PUT` to `/api/procedures/{id}`, where `id` is the `id` of the procedure. You only need to send the fields that are to be updated in the body of the request. Sending up other fields that are not modified, will not do anything.
 
 ### Status Codes
 
@@ -80,7 +80,7 @@ To update a procedure `UPDATE` to `/api/procedures/{id}`, where `id` is the `id`
 ### Example Request
 
 ```http
-UPDATE /api/procedures/7
+PUT /api/procedures/7
 Host: sanaprotocolbuilder.me
 Authorization: Token <token>
 ```
