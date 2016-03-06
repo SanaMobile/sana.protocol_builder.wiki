@@ -245,3 +245,44 @@ Authorization: Token <token>
     "created":"2016-03-05T18:44:51.230806Z"
   }
 ```
+
+## Generating
+
+To generate the XML protocol that a procedure represents, send a `GET` request to `/api/procedures/{id}/generate`, where `id` is the procedure id.
+
+### Status Codes
+
+**200**: Success
+
+**400**: Error in generation. See message for details.
+
+**401**: Invalid Request Token
+
+**404**: Procedure does not exist
+
+### Example Request
+
+```http
+GET /api/procedures/7/generate
+Host: sanaprotocolbuilder.me
+Authorization: Token <token>
+```
+
+### Example Response
+
+```xml
+<Procedure title="Radiology Examination" author="UP Manilla National Telehealth Center", uuid="bed18172-1723-4072-85b8-798616097667" version="2016-03-05T18:48:37.515686Z">
+	<Page>
+		<Element type="ENTRY" id="1" concept="CHIEF COMPLAINT" question="Chief Complaint:" answer=""/>
+	</Page>
+	<Page>
+		<Element type="ENTRY" id="2" concept="HISTORY" question="Short History of Present Illness:" answer=""/>
+	</Page>
+	<Page>
+		<Element type="ENTRY" id="3" concept="PHYSICAL FINDINGS" question="Physical Findings:" answer=""/>
+	</Page>
+	<Page>
+		<Element type="ENTRY" id="4" concept="INITIAL DIAGNOSIS" question="Diagnosis:" answer=""/>
+	</Page>
+</Procedure>
+```
