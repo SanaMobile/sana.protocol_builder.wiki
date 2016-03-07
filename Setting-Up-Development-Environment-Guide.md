@@ -121,7 +121,7 @@ export EMAIL_HOST_PASSWORD='sample_password'
 In one terminal window:
 ```bash
 cd src-django
-./manage syncdb
+./manage migrate
 ./manage runserver
 ```
 
