@@ -40,6 +40,9 @@ brew install postgresql
 
 # Install npm
 brew install npm
+
+# Install redis
+brew install redis
 ```
 
 # 2. Install Project Dependencies
