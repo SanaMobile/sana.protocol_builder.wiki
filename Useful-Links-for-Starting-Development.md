@@ -4,7 +4,15 @@ These are some links to documentation for the libraries and tools Sana Protocol 
 
 ## Front-end
 
-TODO
+- [Backbone](http://backbonejs.org/)
+- [Marionette](http://marionettejs.com/docs/current/)
+- [Handlebars](http://handlebarsjs.com/)
+- [Bootstrap](http://getbootstrap.com/)
+- [i18next](http://i18next.com/docs/)
+- [LESS](http://lesscss.org/features/)
+- [Mocha](https://mochajs.org/)
+- [Sinon](http://sinonjs.org/)
+- [Chai](http://chaijs.com/api/assert/)
 
 ## Server
 
