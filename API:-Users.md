@@ -97,6 +97,8 @@ Authorization: Token <token>
 }
 ```
 
+# User - Password
+
 ## Reset Password
 
 To reset a user's password, there is a 2 step process. The first step is to send a `POST` request to `/api/passwords/reset_password`. The only field required is `email`.
