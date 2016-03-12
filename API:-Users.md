@@ -25,9 +25,9 @@ Only the signed in user can access or modify it. The only alternative is when a 
 To update a user's information, you can send a `PATCH` request to `/api/users/update_details`. There is no need to put any identifiers in the URL, all of that will go in the body. The user's current password is a required field in the request.
 
 ### Required Fields
-| Name | Description |
-|------|-------------|
-| `current-password` | The user's current password |
+| Name | Type | Description |
+|------|------|-------------|
+| `current-password` | `string` | The user's current password |
 
 
 ### Status Codes
@@ -66,9 +66,9 @@ Authorization: Token <token>
 To get a user's details, you can send a `GET` request to `/api/users/{id}` where `id` is the current user's id.
 
 ### Required Fields
-| Name | Description |
-|------|-------------|
-| `id` | The user's id |
+| Name | Type | Description |
+|------|------|-------------|
+| `id` | `int` | The user's id |
 
 ### Status Codes
 
@@ -104,9 +104,9 @@ Authorization: Token <token>
 To reset a user's password, there is a 2 step process. The first step is to send a `POST` request to `/api/passwords/reset_password`. The only field required is `email`.
 
 ### Required Fields
-| Name | Description |
-|------|-------------|
-| `email` | The user's email address used to register the account with |
+| Name | Type | Description |
+|------|------|-------------|
+| `email` | `string` | The user's email address used to register the account with |
 
 ### Status Codes
 
@@ -129,11 +129,11 @@ Host: sanaprotocolbuilder.me
 Once this step has been completed, the user will receive a password reset link in an email. The link expires in 48 hours. In order to complete the password reset, send a `POST` request to `/api/passwords/reset_password_complete`.
 
 ### Required Fields
-| Name | Description |
-|------|-------------|
-| `new_password` | The user's new password |
-| `password_confirmation` | The new password repeated |
-| `reset_token` | The password reset token that is part of the URL the user used to access page |
+| Name | Type | Description |
+|------|------|-------------|
+| `new_password` | `string` | The user's new password |
+| `password_confirmation` | `string` | The new password repeated |
+| `reset_token` | `string` | The password reset token that is part of the URL the user used to access page |
 
 ### Status Codes
 
