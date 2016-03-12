@@ -105,6 +105,60 @@ Authorization: Token <token>
 }
 ```
 
+## Bulk Updates
+
+To update multiple pages, even with partial data, send a `PATCH` request to `/api/pages/partial_bulk_update`. 
+
+### Status Codes
+
+**200**: Object successfully updated
+**400**: Invalid or missing data in request body
+
+### Example Request
+
+```http
+PATCH /api/pages/partial_bulk_update
+Host: sanaprotocolbuilder.me
+Authorization: Token <token>
+```
+
+```json
+[
+  {
+    "id": 2,
+    "display_index": 1
+  },
+  {
+    "id": 3,
+    "display_index": 2
+  }
+]
+```
+
+### Example Response
+
+```json
+[
+  {
+    "id":2,
+    "display_index":1,
+    "procedure":8,
+    "elements":[],
+    "last_modified":"2016-03-06T23:33:32.595421Z",
+    "created":"2016-03-06T23:33:32.595488Z",
+    "show_if":[]
+  },
+  {
+    "id":3,
+    "display_index":2,
+    "procedure":12,
+    "elements":[],
+    "last_modified":"2016-03-06T23:35:32.595421Z",
+    "created":"2016-03-06T23:34:32.595488Z",
+    "show_if":[]
+  }
+]
+```
 ## Deleting
 
 To delete a procedure send a `DELETE` request to `/api/pages/{id}` where the `id` is the `id` of the page to be deleted.
@@ -265,3 +319,4 @@ Authorization: Token <token>
   "show_if":[]
 }
 ```
+
