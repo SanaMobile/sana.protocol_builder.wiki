@@ -139,6 +139,11 @@ In a new terminal window, start redis:
 redis-server
 ```
 
+In order to have your local development send emails, start Celery:
+```bash
+celery --app=sanaprotocolbuilder.celery:app worker --loglevel=INFO
+```
+
 # 5. Extra Configurations
 
 These are optional but highly recommended.
