@@ -80,7 +80,7 @@ Authorization: Token <token>
     "id": 21,
     "is_superuser": false,
     "first_name": "John",
-    "last_name": "Zeena",
+    "last_name": "Doe",
     "username": "jc123",
     "email": "new_email@host.com"
 }
