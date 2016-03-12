@@ -132,7 +132,13 @@ No response body
 
 ## Getting All
 
-To get all procedures that you own `GET` to `/api/procedures`.
+To get all procedures that you own `GET` to `/api/procedures`. If the `only_return_id` flag is provided and set to true as follows: `?only_return_id=true`, then the response object's `pages` array will only contain page ids, and not the full serialized object.
+
+### Optional Flags
+
+| Flag | Type | Description|
+|------|-------|------------|
+| `only_return_id` | `boolean` | If set to `true`, array of pages returned on response will only contain page ids| 
 
 ### Status Codes
 
