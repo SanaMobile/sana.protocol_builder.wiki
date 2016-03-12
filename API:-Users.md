@@ -33,6 +33,7 @@ To update a user's information, you can send a `PATCH` request to `/api/users/up
 ### Status Codes
 
 **200**: The user was updated successfully
+
 **400**: There were bad or missing values in the request body
 
 ### Example Request
@@ -73,13 +74,15 @@ To get a user's details, you can send a `GET` request to `/api/users/{id}` where
 ### Status Codes
 
 **200**: Success
+
 **400**: There were bad or missing values in the request body
+
 **404**: User was not found
 
 ### Example Request
 
 ```http
-PATCH /api/users/41
+GET /api/users/41
 Host: sanaprotocolbuilder.me
 Authorization: Token <token>
 ```
@@ -111,13 +114,16 @@ To reset a user's password, there is a 2 step process. The first step is to send
 ### Status Codes
 
 **200**: Successful request. The password reset link has been queued for email delivery.
+
 **400**: Missing or invalid data in request body
+
 **404**: No user with that email exists
+
 
 ### Example Request
 
 ```http
-PATCH /api/passwords/reset_password
+POST /api/passwords/reset_password
 Host: sanaprotocolbuilder.me
 ```
 ```json
