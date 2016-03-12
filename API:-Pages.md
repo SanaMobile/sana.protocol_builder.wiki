@@ -112,6 +112,7 @@ To update multiple pages, even with partial data, send a `PATCH` request to `/ap
 ### Status Codes
 
 **200**: Object successfully updated
+
 **400**: Invalid or missing data in request body
 
 ### Example Request
