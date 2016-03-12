@@ -57,7 +57,7 @@ pip install -r requirements.txt
 
 ```bash
 cd src-backbone/
-npm install -g bower gulp jshint browserify mocha
+npm install -g gulp jshint browserify mocha
 npm install
 ```
 
