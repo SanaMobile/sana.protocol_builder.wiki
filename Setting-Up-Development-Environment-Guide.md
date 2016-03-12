@@ -19,6 +19,9 @@ sudo apt-get install -y libpq-dev
 # Install Node
 sudo apt-get install -y nodejs npm
 sudo ln -s `which nodejs` /usr/bin/node
+
+# Install redis
+sudo apt-get install -y redis
 ```
 
 ## OSX
@@ -129,6 +132,11 @@ In another terminal window:
 ```bash
 cd src-backbone
 gulp debug
+```
+
+In a new terminal window, start redis:
+```bash
+redis-server
 ```
 
 # 5. Extra Configurations
