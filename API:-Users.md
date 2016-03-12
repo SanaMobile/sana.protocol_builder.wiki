@@ -24,7 +24,7 @@ Only the signed in user can access or modify it. The only alternative is when a 
 
 To update a user's information, you can send a `PATCH` request to `/api/users/update_details`. There is no need to put any identifiers in the URL, all of that will go in the body. The user's current password is a required field in the request.
 
-## Required Fields
+### Required Fields
 | Name | Description |
 |------|-------------|
 | `current-password` | The user's current password |
@@ -65,7 +65,7 @@ Authorization: Token <token>
 
 To get a user's details, you can send a `GET` request to `/api/users/{id}` where `id` is the current user's id.
 
-## Required Fields
+### Required Fields
 | Name | Description |
 |------|-------------|
 | `id` | The user's id |
@@ -101,7 +101,7 @@ Authorization: Token <token>
 
 To reset a user's password, there is a 2 step process. The first step is to send a `POST` request to `/api/passwords/reset_password`. The only field required is `email`.
 
-## Required Fields
+### Required Fields
 | Name | Description |
 |------|-------------|
 | `email` | The user's email address used to register the account with |
@@ -126,7 +126,7 @@ Host: sanaprotocolbuilder.me
 
 Once this step has been completed, the user will receive a password reset link in an email. The link expires in 48 hours. In order to complete the password reset, send a `POST` request to `/api/passwords/reset_password_complete`.
 
-## Required Fields
+### Required Fields
 | Name | Description |
 |------|-------------|
 | `new_password` | The user's new password |
