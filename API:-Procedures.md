@@ -14,6 +14,7 @@ Only the user that owns the procedure may access or modify it.
 
 | Field Name | Type | Required? | Default Value | Read Only? | Description |
 |------------|------|-----------|---------------|------------|-------------|
+| `id` | `int` | Yes | | Yes | The unique id for this procedure. |
 | `title` | `string` | Yes | | No | The name for this procedure |
 | `author` | `string` | No | `owner.first_name + ' ' + owner.last_name` | No | The creator of this procedure |
 | `owner` | `User` | Yes | | No | The user that owns this procedure. This is inferred from the authorization token.  |
@@ -219,7 +220,7 @@ Authorization: Token <token>
 
 ## Get one
 
-To get all procedures that you own `GET` to `/api/procedures/{id}`, Where `id` is the procedure's `id`.
+To get a specific procedure that you own `GET` to `/api/procedures/{id}`, Where `id` is the procedure's `id`.
 
 ### Status Codes
 
