@@ -65,7 +65,7 @@ Authorization: Token <token>
 
 ## Updating
 
-To update a procedure `PUT` to `/api/pages/{id}`, where `id` is the `id` of the page. You only need to send the fields that are to be updated in the body of the request. Sending up other fields that are not modified, will not do anything.
+To update a page `PUT` to `/api/pages/{id}`, where `id` is the `id` of the page. You only need to send the fields that are to be updated in the body of the request. Sending up other fields that are not modified, will not do anything.
 
 ### Status Codes
 
@@ -162,7 +162,7 @@ Authorization: Token <token>
 ```
 ## Deleting
 
-To delete a procedure send a `DELETE` request to `/api/pages/{id}` where the `id` is the `id` of the page to be deleted.
+To delete a page send a `DELETE` request to `/api/pages/{id}` where the `id` is the `id` of the page to be deleted.
 
 ### Status Codes
 
@@ -186,7 +186,7 @@ No response body
 
 ## Getting All
 
-To get all procedures that you own `GET` to `/api/pages`.
+To get all pages that you own `GET` to `/api/pages`.
 
 ### Status Codes
 
@@ -289,7 +289,7 @@ Authorization: Token <token>
 
 ## Get one
 
-To get all procedures that you own `GET` to `/api/pages/{id}`, Where `id` is the procedure's `id`.
+To get a specific page that you own `GET` to `/api/pages/{id}`, Where `id` is the page's `id`.
 
 ### Status Codes
 
@@ -297,12 +297,12 @@ To get all procedures that you own `GET` to `/api/pages/{id}`, Where `id` is the
 
 **401**: Invalid Request Token
 
-**404**: Procedure does not exist
+**404**: Does not exist
 
 ### Example Request
 
 ```http
-GET /api/procedures/7
+GET /api/pages/7
 Host: sanaprotocolbuilder.me
 Authorization: Token <token>
 ```
