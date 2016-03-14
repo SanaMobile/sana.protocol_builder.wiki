@@ -14,6 +14,7 @@ Only the user that owns the procedure that this element is contained in can acce
 
 | Field Name | Type | Required? | Default Value | Read Only? | Description |
 |------------|------|-----------|---------------|------------|-------------|
+| `id` | `int` | Yes | | Yes | The unique id for this element. |
 | `page` | `Page` | Yes | | Yes | The page that this element is on. |
 | `display_index` | `int` | Yes |  | No | Represents where the element is located from 1..n within the page. |
 | `element_type` | `string` | Yes | | No | The type of element. Must be one of: ENTRY, SELECT, MULTI_SELECT, RADIO, DATE, PICTURE, PLUGIN, ENTRY_PLUGIN.  |
