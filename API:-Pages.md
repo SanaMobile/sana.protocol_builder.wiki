@@ -14,6 +14,7 @@ Only the user that owns the procedure that this page is a part of may access or 
 
 | Field Name | Type | Required? | Default Value | Read Only? | Description |
 |------------|------|-----------|---------------|------------|-------------|
+| `id` | `int` | Yes | | Yes | The unique id for this page. |
 | procedure | `Procedure` | Yes | | No | The procedure that this page belongs to. |
 | display_index | `int` | Yes |  | No | Represents where the page is located from 1..n within the procedure. |
 | show_if | `list<ShowIf>` | No | | No | The condition for displaying this page. You can have a maximum of one of these per page.  |
